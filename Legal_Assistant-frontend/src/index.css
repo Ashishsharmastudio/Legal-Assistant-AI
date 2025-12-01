@@ -1,0 +1,334 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   LEGAL ASSISTANT - PROFESSIONAL DESIGN SYSTEM
+   ============================================ */
+
+@layer base {
+
+  /* Root Variables */
+  :root {
+    color-scheme: light;
+
+    /* Refined Professional Color Palette */
+    --color-legal-50: #F8F6F3;
+    --color-legal-100: #F0EBE3;
+    --color-legal-400: #B8A58A;
+    --color-legal-600: #7D6B56;
+    --color-legal-900: #2E2419;
+
+    /* Typography */
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+
+    /* Spacing */
+    --spacing-section: 5rem;
+    --spacing-container: 2rem;
+  }
+
+  /* Global Styles */
+  html {
+    @apply scroll-smooth;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans text-legal-900 bg-legal-50;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  /* Typography Hierarchy */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif font-semibold text-legal-900;
+    letter-spacing: -0.02em;
+  }
+
+  h1 {
+    @apply text-5xl md:text-6xl lg:text-7xl;
+    line-height: 1.1;
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl;
+    line-height: 1.15;
+  }
+
+  h3 {
+    @apply text-3xl md:text-4xl;
+    line-height: 1.2;
+  }
+
+  h4 {
+    @apply text-2xl md:text-3xl;
+  }
+
+  h5 {
+    @apply text-xl md:text-2xl;
+  }
+
+  h6 {
+    @apply text-lg md:text-xl;
+  }
+
+  /* Paragraph Styles */
+  p {
+    @apply text-base md:text-lg text-legal-700;
+    margin-bottom: 1rem;
+  }
+
+  /* Links */
+  a {
+    @apply text-legal-600 hover:text-legal-700 transition-colors duration-200;
+    text-decoration: none;
+  }
+
+  /* Focus Styles */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-legal-400 ring-offset-2;
+  }
+
+  /* Selection */
+  ::selection {
+    @apply bg-legal-400 text-white;
+  }
+}
+
+@layer components {
+
+  /* Button Styles */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-medium transition-all duration-200;
+    @apply focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-legal-600 text-white hover:bg-legal-700;
+    @apply focus:ring-legal-500 shadow-elegant hover:shadow-strong;
+  }
+
+  .btn-secondary {
+    @apply bg-legal-100 text-legal-900 hover:bg-legal-200;
+    @apply focus:ring-legal-400 border border-legal-300;
+  }
+
+  .btn-outline {
+    @apply bg-transparent text-legal-600 border-2 border-legal-600;
+    @apply hover:bg-legal-600 hover:text-white focus:ring-legal-500;
+  }
+
+  /* Card Styles */
+  .card {
+    @apply bg-white rounded-2xl shadow-soft hover:shadow-elegant;
+    @apply transition-shadow duration-300 p-6 md:p-8;
+  }
+
+  .card-elegant {
+    @apply bg-legal-50 border border-legal-200 rounded-2xl;
+    @apply shadow-soft hover:shadow-elegant transition-all duration-300;
+  }
+
+  /* Input Styles */
+  .input {
+    @apply w-full px-4 py-3 rounded-lg border border-legal-300;
+    @apply bg-white text-legal-900 placeholder-legal-400;
+    @apply focus:border-legal-600 focus:ring-2 focus:ring-legal-400 focus:ring-opacity-50;
+    @apply transition-all duration-200;
+  }
+
+  .input-elegant {
+    @apply input bg-legal-50 border-legal-400;
+  }
+
+  /* Container */
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Section */
+  .section {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+
+  /* Text Styles */
+  .text-elegant {
+    @apply font-serif text-legal-900;
+  }
+
+  .text-muted {
+    @apply text-legal-600;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-legal-600 to-legal-800 bg-clip-text text-transparent;
+  }
+
+  /* Divider */
+  .divider {
+    @apply border-t border-legal-200 my-8;
+  }
+
+  .divider-elegant {
+    @apply border-t-2 border-legal-400 my-12 opacity-30;
+  }
+}
+
+@layer utilities {
+
+  /* Animation Utilities */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.4s ease-out;
+  }
+
+  /* Glassmorphism */
+  .glass {
+    @apply bg-white/80 backdrop-blur-lg border border-white/20;
+  }
+
+  /* Professional Legal Gradients */
+
+  /* Background Gradients - Subtle and Sophisticated */
+  .bg-gradient-elegant {
+    background: linear-gradient(135deg, #F8F6F3 0%, #F0EBE3 50%, #E4D7C6 100%);
+  }
+
+  .bg-gradient-warm {
+    background: linear-gradient(135deg, #F0EBE3 0%, #E4D7C6 50%, #D4C2A8 100%);
+  }
+
+  .bg-gradient-dark {
+    background: linear-gradient(135deg, #7D6B56 0%, #5D4E3E 50%, #453829 100%);
+  }
+
+  .bg-gradient-premium {
+    background: linear-gradient(135deg, #B8A58A 0%, #9D8B73 50%, #7D6B56 100%);
+  }
+
+  /* Radial Gradients - For Hero Sections */
+  .bg-gradient-radial-light {
+    background: radial-gradient(ellipse at top, #F8F6F3 0%, #F0EBE3 50%, #E4D7C6 100%);
+  }
+
+  .bg-gradient-radial-warm {
+    background: radial-gradient(ellipse at center, #F0EBE3 0%, #E4D7C6 50%, #D4C2A8 100%);
+  }
+
+  /* Text Gradients - For Headings */
+  .text-gradient {
+    background: linear-gradient(135deg, #7D6B56 0%, #5D4E3E 50%, #453829 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-warm {
+    background: linear-gradient(135deg, #9D8B73 0%, #7D6B56 50%, #5D4E3E 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #D4C2A8 0%, #B8A58A 50%, #9D8B73 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Overlay Gradients - For Images/Cards */
+  .overlay-gradient-dark {
+    position: relative;
+  }
+
+  .overlay-gradient-dark::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(46, 36, 25, 0) 0%, rgba(46, 36, 25, 0.7) 100%);
+    pointer-events: none;
+  }
+
+  .overlay-gradient-elegant {
+    position: relative;
+  }
+
+  .overlay-gradient-elegant::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(125, 107, 86, 0) 0%, rgba(125, 107, 86, 0.5) 100%);
+    pointer-events: none;
+  }
+
+  /* Border Gradients - For Premium Cards */
+  .border-gradient {
+    border: 2px solid transparent;
+    background-image:
+      linear-gradient(white, white),
+      linear-gradient(135deg, #D4C2A8 0%, #B8A58A 50%, #9D8B73 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+
+  .border-gradient-dark {
+    border: 2px solid transparent;
+    background-image:
+      linear-gradient(#F8F6F3, #F8F6F3),
+      linear-gradient(135deg, #7D6B56 0%, #5D4E3E 50%, #453829 100%);
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+  }
+
+  /* Shimmer Effect - For Loading/Premium Elements */
+  .shimmer {
+    background: linear-gradient(90deg,
+        #F0EBE3 0%,
+        #E4D7C6 50%,
+        #F0EBE3 100%);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% 0;
+    }
+
+    100% {
+      background-position: 200% 0;
+    }
+  }
+
+  /* Text Shadow */
+  .text-shadow-sm {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+  }
+
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  }
+
+  .text-shadow-elegant {
+    text-shadow: 0 2px 8px rgba(125, 107, 86, 0.3);
+  }
+
+}
+
+/* Debugging: Remove in production */
+.test-bg {
+  @apply bg-red-500;
+}
